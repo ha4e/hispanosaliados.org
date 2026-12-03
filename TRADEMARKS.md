@@ -1,6 +1,6 @@
 # Trademarks and names
 
-**HA4E**, **Hispanos Aliados for Education**, and the HA4E logo and related marks are trademarks or service marks of Hispanos Aliados for Education, a 501(c)(3) nonprofit organization.
+**HA4E**, **Hispanos Aliados for Education**, and the HA4E logo and related marks are trademarks or service marks of Hispanos Aliados for Education, a nonprofit organization.
 
 ## Use of the code vs. use of our name and marks
 

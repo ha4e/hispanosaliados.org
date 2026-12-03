@@ -1,6 +1,6 @@
 # HA4E Website
 
-JAMStack website for Hispanos Aliados for Education (HA4E), a 501(c)(3) non-profit organization focused on empowering Hispanic youth through education and skilled trades.
+JAMStack website for Hispanos Aliados for Education (HA4E), a non-profit organization focused on empowering Hispanic youth through education and skilled trades.
 
 ## Tech Stack
 
