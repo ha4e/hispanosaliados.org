@@ -1313,6 +1313,11 @@ footer {
     align-items: center;
 }
 
+.leadership-content--image-only {
+    grid-template-columns: minmax(0, 500px);
+    justify-content: center;
+}
+
 .leadership-image-wrap {
     overflow: hidden;
     height: 360px;
